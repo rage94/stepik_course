@@ -1,2 +1,2 @@
 # stepik_course
-qqqq
+задания для курса по АТ
